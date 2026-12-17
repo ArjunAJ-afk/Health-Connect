@@ -1,0 +1,70 @@
+{
+  "chest pain": {
+    "question": "Is the pain spreading to your arm or jaw?",
+    "yes": {
+      "department": "Cardiology",
+      "urgency": "High"
+    },
+    "no": {
+      "question": "Does the pain worsen when breathing deeply?",
+      "yes": {
+        "department": "Pulmonology",
+        "urgency": "Medium"
+      },
+      "no": {
+        "department": "General Medicine",
+        "urgency": "Low"
+      }
+    }
+  },
+
+  "headache": {
+    "question": "Is the headache sudden and severe?",
+    "yes": {
+      "department": "Neurology",
+      "urgency": "High"
+    },
+    "no": {
+      "question": "Does light or sound worsen the headache?",
+      "yes": {
+        "department": "Neurology",
+        "urgency": "Medium"
+      },
+      "no": {
+        "department": "General Medicine",
+        "urgency": "Low"
+      }
+    }
+  },
+
+  "abdominal pain": {
+    "question": "Is the pain severe and persistent?",
+    "yes": {
+      "department": "Gastroenterology",
+      "urgency": "High"
+    },
+    "no": {
+      "question": "Does the pain occur after eating?",
+      "yes": {
+        "department": "Gastroenterology",
+        "urgency": "Medium"
+      },
+      "no": {
+        "department": "General Medicine",
+        "urgency": "Low"
+      }
+    }
+  },
+
+  "persistent cough": {
+    "question": "Is the cough producing mucus?",
+    "yes": {
+      "department": "Pulmonology",
+      "urgency": "Medium"
+    },
+    "no": {
+      "department": "Pulmonology",
+      "urgency": "Low"
+    }
+  }
+}

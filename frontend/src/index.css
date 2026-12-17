@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================
+   GLOBAL RESET & SMOOTH UI
+============================ */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Improve font rendering */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================
+   PREMIUM INPUT STYLING
+============================ */
+
+.input-field {
+  @apply w-full p-4 rounded-xl border border-slate-200 
+         bg-white text-slate-800
+         dark:bg-slate-800 dark:text-white dark:border-slate-700
+         focus:ring-2 focus:ring-blue-500 
+         focus:border-blue-500
+         outline-none transition duration-300;
+}
+
+/* ============================
+   BUTTON BASE STYLE
+============================ */
+
+.btn-primary {
+  @apply bg-gradient-to-r from-blue-600 to-indigo-600
+         text-white py-4 rounded-xl
+         hover:from-blue-700 hover:to-indigo-700
+         transition duration-300 shadow-md hover:shadow-lg;
+}
+
+/* ============================
+   GLASS CARD EFFECT
+============================ */
+
+.glass-card {
+  @apply bg-white/80 dark:bg-slate-800/80
+         backdrop-blur-lg rounded-3xl shadow-2xl;
+}
+
+/* ============================
+   PREMIUM SCROLLBAR
+============================ */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #3b82f6, #6366f1);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(to bottom, #2563eb, #4f46e5);
+}

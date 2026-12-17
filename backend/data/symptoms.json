@@ -1,0 +1,114 @@
+{
+  "Cardiology": [
+    "chest pain",
+    "chest tightness",
+    "pressure in chest",
+    "heart palpitations",
+    "rapid heartbeat",
+    "slow heartbeat",
+    "pain radiating to arm",
+    "pain radiating to jaw",
+    "shortness of breath during activity",
+    "swelling in legs",
+    "swelling in ankles",
+    "fatigue with heart problems"
+  ],
+
+  "Neurology": [
+    "headache",
+    "migraine",
+    "dizziness",
+    "vertigo",
+    "seizures",
+    "memory loss",
+    "numbness in hands",
+    "numbness in legs",
+    "tingling sensation",
+    "loss of balance",
+    "confusion",
+    "difficulty speaking"
+  ],
+
+  "Orthopedics": [
+    "joint pain",
+    "knee pain",
+    "shoulder pain",
+    "back pain",
+    "lower back pain",
+    "neck pain",
+    "hip pain",
+    "muscle pain",
+    "bone fracture",
+    "joint stiffness",
+    "swollen joints"
+  ],
+
+  "Dermatology": [
+    "skin rash",
+    "itchy skin",
+    "red skin",
+    "skin redness",
+    "skin swelling",
+    "acne",
+    "eczema",
+    "psoriasis",
+    "fungal infection",
+    "hair loss",
+    "dandruff"
+  ],
+
+  "Pulmonology": [
+    "persistent cough",
+    "dry cough",
+    "cough with mucus",
+    "shortness of breath",
+    "breathing difficulty",
+    "wheezing",
+    "chest congestion",
+    "asthma symptoms"
+  ],
+
+  "Gastroenterology": [
+    "stomach pain",
+    "abdominal pain",
+    "acid reflux",
+    "heartburn",
+    "nausea",
+    "vomiting",
+    "bloating",
+    "constipation",
+    "diarrhea",
+    "indigestion"
+  ],
+
+  "ENT": [
+    "ear pain",
+    "hearing loss",
+    "ringing in ears",
+    "sore throat",
+    "tonsil pain",
+    "sinus pressure",
+    "blocked nose",
+    "runny nose",
+    "nasal congestion"
+  ],
+
+  "Ophthalmology": [
+    "eye pain",
+    "blurred vision",
+    "red eyes",
+    "itchy eyes",
+    "dry eyes",
+    "double vision",
+    "vision loss"
+  ],
+
+  "Dentistry": [
+    "tooth pain",
+    "gum bleeding",
+    "tooth sensitivity",
+    "swollen gums",
+    "jaw pain",
+    "bad breath"
+  ]
+}
